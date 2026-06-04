@@ -8,8 +8,8 @@
     "android:build": "cd android && ./gradlew assembleDebug",
     "ios": "react-native run-ios",
     "lint": "eslint .",
-    "start": "react-native start --port 8081 --reset-cache",
-    "start:clean": "react-native start --reset-cache --port 8081",
+    "start": "node init && react-native start --port 8081 --reset-cache",
+    "start:clean": "node init && react-native start --reset-cache --port 8081",
     "test": "jest"
   },
   "dependencies": {
